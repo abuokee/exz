@@ -1,0 +1,161 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+body{
+background-image: url(./photo_2024-03-15_16-51-18.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.cc{
+    background-color: rgba(155, 155, 155, 0.544);
+   backdrop-filter: blur(9px);
+    height: 650px;
+    width: 300px;
+    border-radius: 30px;
+    margin: 30px 60px;
+    box-shadow: 2px 2px 8px black;
+}
+.search{
+    width: 250px;
+    margin: 30px 20px;
+}
+.cloudd{
+    width: 200px;
+   margin-left: 50px;
+
+}
+.font{
+    display: flex;
+    gap: 5px;
+    color: white;
+    width: fit-content;
+ margin: 20px auto;
+}
+.gradus{
+    color: white;
+    margin-left: 55px;
+}
+.mon{
+    margin-left: 55px;
+    color: white;
+}
+.line{
+    background-color: white;
+    height: 1px;
+    width: 250px;
+    margin: 10px auto;
+}
+.day{
+    color: white;
+    word-spacing: 2px;
+    font-size: large;
+    width: fit-content;
+    margin: 0 auto;
+}
+.days{
+    margin-top: 10px;
+display: flex;
+gap: 20px;
+color: white;
+justify-content: center;
+}
+.cloud{
+    margin-top: 20px;
+display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+.text1{
+    color: white;
+    width: 200px;
+
+    font-size: small;
+}
+.cloud1{
+    display: flex;
+    background-color: rgba(126, 111, 111, 0.777);
+    border-radius: 10px;
+    padding: 5px;
+    width: 50px;
+}
+.cloud2{
+       background-color: rgba(126, 111, 111, 0.777);
+    border-radius: 10px;
+    padding: 5px;
+    width: 50px;
+}
+.bb{
+    display: flex;
+   
+}
+.snow{
+    font-size: 50px;
+    color: white;
+   margin-left: 70px;
+    margin-top: 50px;
+    width: fit-content;
+   
+}
+.card1{
+    background-color: rgba(155, 155, 155, 0.544);
+   backdrop-filter: blur(8px);
+   width: 110px;
+   height: 155px;
+   border-radius: 20px;
+     box-shadow: 2px 2px 8px black;
+     
+}
+.cards{
+    display: flex;
+    margin: 40px 50px;
+    gap: 50px;
+}
+.clock{
+    color: white;
+border-bottom: 1px solid white;
+margin: 0px auto;
+margin-top: 20px;
+width: fit-content;
+}
+.rain{
+    width: 50px;
+    padding: 5px;
+    background-color: rgb(83, 83, 83);
+    border-radius: 10px;
+    margin: 10px 30px;
+}
+.sun{
+    background-color: white;
+    
+}
+.h2{
+    color: white;
+    font-weight: 100;
+    width: fit-content;
+    margin: 0 auto;
+}
+.highlight{
+     background-color: rgba(155, 155, 155, 0.544);
+   backdrop-filter: blur(10px);
+   height: 250px;
+   width: 300px;
+    box-shadow: 2px 2px 8px black;
+    border-radius: 30px;
+    padding: 40px 20px;
+}
+.highlights{
+    display: flex;
+   gap: 100px;
+   margin: 20px 80px;
+  
+}
+.highlight p{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
